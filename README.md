@@ -1,5 +1,8 @@
 # CodeJFormCalculadora-Carlos2
 
+<img width="410" height="266" alt="image" src="https://github.com/user-attachments/assets/c10acbf0-cae9-4471-9390-5e64be71859f" />
+
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JPanel.java to edit this template
